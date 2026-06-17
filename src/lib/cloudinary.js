@@ -2,6 +2,6 @@ import { Cloudinary } from '@cloudinary/url-gen';
 
 export const cld = new Cloudinary({
   cloud: {
-    cloudName: import.meta.env.VITE_CLOUDINARY_CLOUD_NAME || 'daf8xxytg',
+    cloudName: import.meta.env.VITE_CLOUDINARY_CLOUD_NAME || 'djpeq2yk5',
   },
 });

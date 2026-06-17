@@ -2,7 +2,7 @@
   "name": "tbm",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://rinaudGael.github.io/TBM",
+  "homepage": "https://rinaudGael.github.io/Final-TBM",
   "type": "module",
   "scripts": {
     "dev": "vite",
